@@ -1,7 +1,7 @@
 Welcome to the Reach-To-Target framework Wiki!
 
-# Getting started
+[Getting Started](https://github.com/shanaam/unity-reachToTarget-remake/wiki/Getting-started)
 
-# Creating a new experiment
+[Creating A New Experiment](https://github.com/shanaam/unity-reachToTarget-remake/wiki/Creating-A-New-Experiment)
 
-# Settings in JSON files
+[Experiment Settings in JSON](https://github.com/shanaam/unity-reachToTarget-remake/wiki/Experiment-Settings-in-JSON)
